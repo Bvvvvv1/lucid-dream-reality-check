@@ -22,6 +22,12 @@ Download the latest APK from the Releases page:
 - Calculates the daily reality-check completion rate
 - Helps users build a consistent reality-check habit
 - Stores all user data locally on the device
+  <img width="921" height="2048" alt="image" src="https://github.com/user-attachments/assets/cfe6ed2e-5cc6-465b-821d-e981edb1640f" />
+  <img width="1260" height="2800" alt="image" src="https://github.com/user-attachments/assets/f03d3786-9a3d-4d20-8fc3-f819abb127b6" />
+
+
+
+
 
 ## How to Use
 
