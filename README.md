@@ -1,4 +1,4 @@
-# lucid-dream-reality-check
+# lucid-dream-reality-check(english and chinese version)
 A lucid dreaming assistant that sends customizable reality check reminders to help you practice lucid dreaming.
 # Reality Check Reminder
 
